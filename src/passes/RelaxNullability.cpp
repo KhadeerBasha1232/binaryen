@@ -50,6 +50,8 @@ namespace wasm {
 
 namespace {
 
+// TEST TEST TEST
+
 // Return the set of types that can't be relaxed, besides public types which are
 // anyway ignored by GlobalTypeRewriter. The following and their supertypes are
 // not relaxable:
